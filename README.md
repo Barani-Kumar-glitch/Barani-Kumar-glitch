@@ -31,8 +31,8 @@ A passionate **Full-Stack Developer** and **UI/UX enthusiast** completed a Bache
 #### [Portfolio](https://baranikumar-portfolio.netlify.app/)
 My Porfolio has Info of my all GitHub in it . The Focused Objective of Creating the Portfolio is to Share Knowledge of How much i know about the UI/UX Design and AI Prompting Style 
 
-#### [Spotter](https://spotter-4030.onrender.com/)
-A dedicated fitness companion featuring calorie calculators, personalized weight loss/gain plans, and interactive workout routines. Built with a robust Django backend and a custom-styled frontend.Integrated Spotter AI for more Convenient
+#### [Used Vehicle](https://used-vehicle-0yyp.onrender.com/)
+Automotive marketplace platform designed to streamline secondhand vehicle commerce by bridging the gap between administrative operations, buyers, and renters. It provides a centralized hub for managing vehicle listings, rental bookings, driver allocations, and referral commissions through distinct, role-based portals.
 
 #### [Project Showcase Portal](https://project-showcase-portal.onrender.com/)
 Project management system designed to streamline IT service workflows by bridging the gap between administrative project tracking and client engagement. It provides a centralized hub for managing project lifecycles, financial data, and client requests through distinct, secure portals.
