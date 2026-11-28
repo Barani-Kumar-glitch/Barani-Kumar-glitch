@@ -48,7 +48,7 @@ Project management system designed to streamline IT service workflows by bridgin
 
 ### 📫 Connect with Me
 * **GitHub:** [@Barani-Kumar-glitch](https://github.com/Barani-Kumar-glitch)
-* **Email:** boss002racer@gmail.com 
+* **Email:** er.baranikumar@gmail.com
 
 ---
 
